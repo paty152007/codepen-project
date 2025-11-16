@@ -1,0 +1,153 @@
+/* Header common styles*/
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    padding-left: 40px;
+    background-color: black;
+}
+/* Logo style */
+.header-wrapper > .left-part-header >.logo img {
+    height: 45px;
+    width: auto;
+}
+
+/* Left Side Header styles */
+.header-wrapper > .left-part-header {
+    display: grid;
+    grid-template-columns: auto auto  ;
+    justify-content: start;
+}
+
+/* Nav Bar styles */
+.header-wrapper > .left-part-header > .nav-bar-wrapper {
+    display: grid;
+    grid-template-rows: auto auto;
+    justify-content: start;
+    align-content: center;
+    margin-left: 40px;
+    row-gap: 6px;
+}
+
+.header-wrapper > .left-part-header > .nav-bar-wrapper > #first-bar {
+    color: #d4b44c;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.header-wrapper > .left-part-header >.nav-bar-wrapper > .second-bar {
+    display: flex;
+    gap: 25px;
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+}
+
+.header-wrapper > .left-part-header > .nav-bar-wrapper > .second-bar > #spark {
+    color: #9ea2a8;
+    font-size: 18px;
+    gap: 5px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.header-wrapper > .left-part-header > .nav-bar-wrapper > .second-bar > #spark i {
+    font-size: 0.85em;
+    margin-left: 4px;
+    color: #9ea2a8;
+}
+
+/* Right Part Header Styles */
+.header-wrapper > .right-part-header > .buttons-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.header-wrapper > .right-part-header > .buttons-wrapper > .create-button  {
+    background-color: #444857;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-weight: 600;
+    display:flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header-wrapper > .right-part-header >.buttons-wrapper > .create-button i {
+    color: #47cf73;
+    font-size: 18px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.search-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search-logo i {
+    font-size: 22px;
+    color:#9ea2a8 ;
+}
+
+.header-wrapper > .right-part-header > .buttons-wrapper > .log-in-button {
+    background-color: #444857;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-weight: 600;
+    display:flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header-wrapper > .right-part-header > .buttons-wrapper > .sign-up-button {
+    background-color: #444857;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-weight: 600;
+    display:flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+
+@media (max-width: 900px) {
+
+    .header-wrapper {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 10px; 
+    }
+
+    .left-part-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-bar-wrapper {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .right-part-header .buttons-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .create-button,
+    .log-in-button,
+    .sign-up-button {
+        padding: 12px 18px;
+    }
+}
