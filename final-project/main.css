@@ -95,7 +95,7 @@ font-style: normal;
 @media (max-width: 900px) {
     .main-wrapper {
         flex-direction: column;
-        padding: 20px 20px 0 20px; /* 🔥 CAMBIO CLAVE: sin padding-left grande */
+        padding: 20px 20px 0 20px;
         align-items: center;
         text-align: center;
     }
